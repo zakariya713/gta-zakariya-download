@@ -1,9 +1,10 @@
-# GTA Zakariya Super Hero - Downloads
+# GTA Zakariya Super Hero - Download
 
-## New install
-1. Download `GTAHype_v3.4_Setup.exe` from the latest Release and install the game.
-2. Download `GTA_Zakariya_Update.zip`, extract it, then right-click `install_zakariya.bat` and choose **Run as administrator**.
-3. Start the game and enter your activation key (internet required). Keys are given by the admin.
+**Download `GTAZakariya_v3.4_Setup.exe` from the latest Release (Releases > v3.4-zakariya) and run it.**
+It installs the full game, the Visual C++ runtime if missing, and creates a desktop shortcut.
 
-## Already installed
-Only download `GTA_Zakariya_Update.zip`, extract it and run `install_zakariya.bat` as administrator.
+1. Run the installer (administrator rights are asked once).
+2. Start "GTA Zakariya Super Hero" from the desktop.
+3. Enter your activation key (internet required). Keys are given by the admin.
+
+To uninstall: Windows Settings > Apps > GTA Zakariya Super Hero.
